@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { background: #121212; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .grid { display: grid; grid-template-columns: repeat(3, 200px); gap: 20px; }
+        .app-card { background: #333; padding: 20px; border-radius: 15px; text-align: center; cursor: pointer; transition: transform 0.2s; border: 3px solid transparent; }
+        .app-card:focus { border-color: #cf0652; transform: scale(1.1); outline: none; }
+        img { width: 80px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="app-card" tabindex="1" onclick="window.location.href='https://www.youtube.com'">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" alt="YouTube">
+            <div>YouTube</div>
+        </div>
+        
+        <div class="app-card" tabindex="2" onclick="window.location.href='https://www.netflix.com'">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
+            <div>Netflix</div>
+        </div>
+
+        <div class="app-card" tabindex="3" onclick="window.location.href='https://www.plex.tv/web'">
+            <img src="https://www.plex.tv/wp-content/uploads/2022/01/Plex-Logo-Full-Color-White-Type.png" alt="Plex">
+            <div>Plex</div>
+        </div>
+    </div>
+</body>
+</html>
